@@ -1,0 +1,24 @@
+{
+  "name": "Compaq Plasma",
+  "version": "1.0",
+  "manifest_version": 3,
+  "theme": {
+    "colors": {
+      "toolbar": [26, 10, 8],
+      "tab_text": [255, 107, 71],
+      "tab_background_text": [255, 107, 71],
+      "bookmark_text": [255, 107, 71],
+      "ntp_background": [26, 10, 8],
+      "ntp_text": [255, 107, 71],
+      "ntp_link": [255, 68, 34],
+      "button_background": [153, 38, 17],
+      "frame": [26, 10, 8],
+      "frame_inactive": [26, 10, 8],
+      "frame_incognito": [26, 10, 8],
+      "frame_incognito_inactive": [26, 10, 8]
+    },
+    "tints": {
+      "buttons": [0.0, 0.0, 0.0]
+    }
+  }
+}

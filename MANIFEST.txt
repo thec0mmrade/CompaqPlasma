@@ -1,0 +1,83 @@
+COMPAQ PORTABLE III PLASMA DISPLAY THEME
+========================================
+Complete Theme Package for Omarchy Linux
+
+THEME FILES CREATED
+===================
+
+Configuration Files (16 total):
+--------------------------------
+1.  alacritty.toml               - Alacritty terminal theme
+2.  btop.theme                   - btop system monitor theme  
+3.  chromium.theme               - Chromium/Chrome browser theme
+4.  ghostty.conf                 - Ghostty terminal with CRT shader
+5.  hyprland.conf                - Hyprland window manager colors
+6.  hyprland-preview-share-picker.css - Screen share picker theme
+7.  hyprlock.conf                - Hyprlock screen lock theme
+8.  icons.theme                  - Icon theme configuration
+9.  kitty.conf                   - Kitty terminal theme
+10. mako.ini                     - Mako notification daemon theme
+11. neovim.lua                   - NeoVim color scheme
+12. swayosd.css                  - SwayOSD on-screen display theme
+13. vscode.json                  - VS Code editor theme
+14. walker.css                   - Walker app launcher theme
+15. waybar.css                   - Waybar status bar theme
+16. COLORS.md                    - Color palette reference
+
+Documentation Files (3 total):
+------------------------------
+1. README.md                     - Complete theme documentation
+2. INSTALL.md                    - Installation instructions
+3. COLORS.md                     - Developer color reference
+
+Directory Structure:
+-------------------
+backgrounds/                     - Directory for wallpapers/screenshots
+
+COLOR PALETTE
+=============
+Screen Black    #1A0A08  (26, 10, 8)      - Background
+Shadow Text     #992611  (153, 38, 17)    - Dim elements
+Deep Plasma     #CC3319  (204, 51, 25)    - Secondary
+Plasma Red      #FF4422  (255, 68, 34)    - Accents
+Bright Display  #FF6B47  (255, 107, 71)   - Primary text
+Amber Glow      #FF8566  (255, 133, 102)  - Highlights
+
+FEATURES
+========
+✓ System-wide color consistency
+✓ CRT shader for authentic plasma display effect
+✓ 16 application configurations
+✓ Complete terminal emulator support (Ghostty, Kitty, Alacritty)
+✓ Window manager integration (Hyprland, Hyprlock)
+✓ Editor themes (Neovim, VS Code)
+✓ System monitor theme (btop)
+✓ Notification and OSD theming
+✓ Browser theme support
+✓ Comprehensive documentation
+
+STATISTICS
+==========
+Total Files:      19
+Total Lines:      879
+Theme Version:    1.0.0
+Created:          2026-01-02
+
+INSTALLATION
+============
+See INSTALL.md for detailed installation instructions
+
+Quick install:
+  cp -r Base/compaq-plasma ~/.local/share/omarchy/themes/
+  omarchy-theme set compaq-plasma
+
+REFERENCES
+==========
+Based on: Compaq Portable III (Model 2660) plasma display
+Era: Mid-1980s portable computing
+Display Type: Gas plasma (amber-orange phosphor)
+Color Temperature: ~2000-2500K
+
+LICENSE
+=======
+MIT License - Free to use and modify
